@@ -1,0 +1,11 @@
+{
+  "name": "use-global-hook-react19-env",
+  "private": true,
+  "description": "React 19 install used by the react19 vitest project",
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "use-sync-external-store": "^1.7.0"
+  }
+}
