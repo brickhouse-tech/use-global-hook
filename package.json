@@ -31,6 +31,7 @@
     "@testing-library/react": "^16.0.0",
     "@types/react": "^18.0.0",
     "@types/react-dom": "^18.0.0",
+    "@types/use-sync-external-store": "^1.7.0",
     "@vitest/coverage-v8": "^5.1.0",
     "commit-and-tag-version": "^12.0.0",
     "eslint": "^9.0.0",
@@ -47,5 +48,8 @@
     "extends": [
       "@commitlint/config-conventional"
     ]
+  },
+  "dependencies": {
+    "use-sync-external-store": "^1.2.2"
   }
 }
