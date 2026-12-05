@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.2.0](https://github.com/brickhouse-tech/use-global-hook/compare/v1.1.23...v1.2.0) (2026-12-05)
+
+
+### Features
+
+* subscribe via useSyncExternalStore and add selectors ([8ad5b40](https://github.com/brickhouse-tech/use-global-hook/commit/8ad5b40801441da1ebf269d4f734a3efaf0dac81))
+
 ## [1.1.23](https://github.com/brickhouse-tech/use-global-hook/compare/v1.1.22...v1.1.23) (2026-12-03)
 
 ## [1.1.22](https://github.com/brickhouse-tech/use-global-hook/compare/v1.1.21...v1.1.22) (2026-12-01)
