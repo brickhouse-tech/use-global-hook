@@ -18,7 +18,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "test:setup": "npm ci --prefix test-env/react19"
   },
   "peerDependencies": {
     "react": ">=16.8"
